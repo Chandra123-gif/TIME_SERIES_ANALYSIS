@@ -1,0 +1,1 @@
+FORECAST_DAYS = 30
